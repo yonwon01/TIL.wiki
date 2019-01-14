@@ -63,9 +63,13 @@
             ![pvc-image](https://github.com/yonwon01/TIL/blob/master/image/pvc-image.png)
 
 * deployment 란?
+    * pod에 대한 스펙을 deployment 를 통해 정의(기술) 한다.
+    * scale in / out 될 수 있으며, 배포되고 update 되는 모든 버전을 추적하여 간단한 rollback을 수행한다.
+    * replica set을 만드는 것보다 더 윗 단계의 선언(추상표현)이다. 즉, deployment를 생성함으로써 pod와 replica set을 생성할 수 있다.
 
-
-
+        ![2019-01-14 11 07 08](https://user-images.githubusercontent.com/30580971/51094034-ab968580-17ec-11e9-987a-a9a040f2c969.png)
+  
+    - deployment 정의한 yaml파일 
 
 
 * 컨테이너 오케스트레이션 이란? 
@@ -76,6 +80,9 @@
     * 구성 스크립트 : 특정 어플리케이션 구성 정보를 컨테이너에 로드할 수 있다.
     * 모니터링 : 컨테이너의 상태를 감시하고, 로드밸런싱을 수행할 수 있다, 컨테이너의 장애를 탐지하고 새로운 인스턴스를 기동가능하다, 필요시 컨테이너를 추가하거나 삭제할 수 도 있다.
     * 서비스 탐색 : 사용자가 일일이 서비스를 지정하지 않고, 컨테이너가 적합한 자원을 찾기 위해 서비스 탐색을 사용하고, 외부로 노출시킨다.
+
+        ![kubernetes_architect](https://user-images.githubusercontent.com/30580971/51093711-c287a880-17e9-11e9-8446-5d366e074421.png)
+
     
 
 
